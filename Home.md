@@ -59,3 +59,10 @@ This project implements a simplistic version of the classic Space Invaders game 
 [Full Game Play Video](https://youtube.com/shorts/3RELXqaCf6M)
 
 # References
+1: All files were provided by Dr. Peter Jamieson in a zip file (VGA_ON_DE1_SOC_2024.zip) on Canvas to assist with the project. Any further references for these files can be accessed using his original files. The vga_driver_to_frame_buf.v file was the only one that was edited to make this project.
+
+2: [FPGA-Space_Invaders](https://github.com/aleksa726/FPGA-Space-Invaders) was analyzed and used to help guide my thought process for approaching the project.
+
+3: [SpaceInvadersFpgaGame](https://github.com/nikkatsa7/SpaceInvadersFpgaGame?tab=readme-ov-file) was analyzed and used to help guide my thought process for approaching the project.
+
+4: [fpga-space-invaders](https://github.com/bhaveshghantiwala/fpga-space-invaders?tab=readme-ov-file#readme) was analyzed and used to help guide my thought process for approaching the project.
