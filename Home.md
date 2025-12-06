@@ -41,3 +41,9 @@ In order to truly match the nostalgic feel of the original Space Invaders, some 
 This project implements a simplistic version of the classic Space Invaders game using Verilog and VGA output. The implementation of a finite state machine, combinational logic, and arithmetic operations allow this project to be possible. Using the keys on the DE1-SoC, the user must avoid projectiles from three rows of aliens while simultaneously firing back at the aliens. The player loses if the aliens manage to hit them, but the player wins if they manage to defeat all 30 aliens on the screen.
 # Project Pictures/Videos
 ## Game Play Screen
+<img width="590" height="407" alt="IMG_8399" src="https://github.com/user-attachments/assets/c6f868b0-4dfa-4dff-8ac7-01d066d7b6b4" />
+## Win Screen
+<img width="590" height="399" alt="IMG_8400" src="https://github.com/user-attachments/assets/a8335a16-beac-432f-9162-38f1cb8b1dad" />
+## Lose Screen
+<img width="590" height="388" alt="IMG_8401" src="https://github.com/user-attachments/assets/45af3828-adbf-41a2-a6a9-cd8776e11dec" />
+## Game Play Video
