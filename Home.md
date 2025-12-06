@@ -49,4 +49,8 @@ This project implements a simplistic version of the classic Space Invaders game 
 ## Lose Screen
 <img width="590" height="388" alt="IMG_8401" src="https://github.com/user-attachments/assets/45af3828-adbf-41a2-a6a9-cd8776e11dec" />
 
-## Game Play Video
+## Videos
+Shortened Game Play Video:
+Win Video:
+Lose Video:
+Full Game Play Video:
