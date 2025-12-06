@@ -33,3 +33,5 @@ This state checks if all aliens are defeated. If they are, "win" is set equal to
 In this section, the VGA memory is updated with the current positions of all the objects. The FSM moves back to PLAYER_MOVE after this state.
 ### ERROR
 If the FSM enters an invalid state, LEDR[9] is turned to 1 and lights up.
+## End Game
+If all aliens are destroyed and the player wins, the screen will change to a blank background with just the word "WIN." If the player is hit by an alien bullet, the screen will change to a blank background with just the word "LOSE."
