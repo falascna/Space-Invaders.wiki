@@ -42,8 +42,11 @@ This project implements a simplistic version of the classic Space Invaders game 
 # Project Pictures/Videos
 ## Game Play Screen
 <img width="590" height="407" alt="IMG_8399" src="https://github.com/user-attachments/assets/c6f868b0-4dfa-4dff-8ac7-01d066d7b6b4" />
+
 ## Win Screen
 <img width="590" height="399" alt="IMG_8400" src="https://github.com/user-attachments/assets/a8335a16-beac-432f-9162-38f1cb8b1dad" />
+
 ## Lose Screen
 <img width="590" height="388" alt="IMG_8401" src="https://github.com/user-attachments/assets/45af3828-adbf-41a2-a6a9-cd8776e11dec" />
+
 ## Game Play Video
