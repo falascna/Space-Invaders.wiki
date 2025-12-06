@@ -16,10 +16,20 @@ In this section, the VGA display is updated in two ways. First, pixel generation
 ## Finite State Machine
 The finite state machine consists of 10 states which are responsible for game timings, state transitions, and logic.
 ### INIT
-Init sets up the game by starting the player in the center of the screen at the bottom. It also initializes the aliens in the three rows. Bullets are inactive during this state, and the FSM moves to "PLAYER_MOVE."
+Init sets up the game by starting the player in the center of the screen at the bottom. It also initializes the aliens in the three rows. Bullets are inactive during this state, and the FSM moves to PLAYER_MOVE.
 ### PLAYER_MOVE
 This state gives the player the ability to move. The player can move left or right, and the speed is controlled with a timer called PLAYER_MOVE_THRESHOLD. The player's speed can be adjusted by increasing or decreasing this value. The player is also limited to only move within the constraints of the screen. Essentially, the player cannot move beyond the screen boundaries. From here, the FSM moves to ALIEN_MOVE.
 ### ALIEN_MOVE
 In the state the aliens are given the ability to move horizontally to the right. The alien's speed is controlled with a timer called "move_timer." This keeps the aliens from moving too slow, which the game would not be challenging, or too fast, which the game would be too difficult. Also, in this state the aliens wrap around to the left side of the screen once they hit the right edge of the screen. This allows the game to continue until all aliens are killed or the player is killed. The FSM then moves onto the PLAYER_SHOOT state.
 ### PLAYER_SHOOT and BULLET_MOVE
-I know I said the FSM goes from ALIEN_MOVE to PLAYER_SHOOT, but I am also including BULLET_MOVE in this section because it goes hand-and-hand with PLAYER_SHOOT. Just note that once PLAYER_SHOOT is complete the following state is BULLET_MOVE. In these sections, the player bullet spawns when KEY[1] is pressed. The bullet moves upward at a set speed using a parameter called "STEP_SIZE." Collison detection is performed with the alive aliens in which both the player bullet and alien are deactivated if a player bullet hits an alien. Following this state is one
+I know I said the FSM goes from ALIEN_MOVE to PLAYER_SHOOT, but I am also including BULLET_MOVE in this section because it goes hand-and-hand with PLAYER_SHOOT. Just note that once PLAYER_SHOOT is complete the following state is BULLET_MOVE. In these sections, the player bullet spawns when KEY[1] is pressed. The bullet moves upward at a set speed using a parameter called "STEP_SIZE." Collison detection is performed with the alive aliens in which both the player bullet and alien are deactivated if a player bullet hits an alien. Following this state is ALIEN_BULLETS.
+### ALIEN_BULLETS
+In this state, the aliens shoot bullets randomly using a linear feedback shift register for pseudorandom number generation. In a given moment, up to five alien bullets can exist. Alien bullets move downward and deactivate when they hit the bottom of the screen or the player. If the bullet hits a player, "game_over" is set equal to 1. After this state, the FSM moves to COLLISON.
+### COLLISION
+Here, the game checks if the player collides with any of the alive alien bullets. If collision is detected then the game is over and the player loses. From here, the next state is WIN_CHECK.
+### WIN_CHECK
+This state checks if all aliens are defeated. If they are, "win" is set equal to 1, and the FSM moves to DRAW.
+### DRAW
+In this section, the VGA memory is updated with the current positions of all the objects. The FSM moves back to PLAYER_MOVE after this state.
+### ERROR
+If the FSM enters an invalid state, LEDR[9] is turned to 1 and lights up.
