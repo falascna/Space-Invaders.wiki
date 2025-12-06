@@ -56,4 +56,6 @@ This project implements a simplistic version of the classic Space Invaders game 
 
 [Lose Scenario Video](https://youtube.com/shorts/uLcwAIIROLc)
 
-[Full Game Play]()
+[Full Game Play Video](https://youtube.com/shorts/3RELXqaCf6M)
+
+# References
