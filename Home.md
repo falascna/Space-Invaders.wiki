@@ -35,3 +35,5 @@ In this section, the VGA memory is updated with the current positions of all the
 If the FSM enters an invalid state, LEDR[9] is turned to 1 and lights up.
 ## End Game
 If all aliens are destroyed and the player wins, the screen will change to a blank background with just the word "WIN." If the player is hit by an alien bullet, the screen will change to a blank background with just the word "LOSE."
+# Potential Project Improvements
+In order to truly match the nostalgic feel of the original Space Invaders, some improvements that can be made to the game are: give the player more than one life, have the aliens move back and forth, have the aliens move downward, increase the number of aliens, and finetune the sprites, adding sound, and adding a score display. Finetuning the sprites would allow the game to look more finished and professional, but would not add anything extra to it. Every other potential improvement has the chance to elevate the game to a higher level of difficulty to the player. This will also make each time you play the game feel like an unique experience, really giving the game a more dynamic feel. 
