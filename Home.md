@@ -50,7 +50,8 @@ This project implements a simplistic version of the classic Space Invaders game 
 <img width="590" height="388" alt="IMG_8401" src="https://github.com/user-attachments/assets/45af3828-adbf-41a2-a6a9-cd8776e11dec" />
 
 ## Videos
-Shortened Game Play Video:
+Shortened Game Play Video:[[Shortened Game Play Video](https://youtube.com/shorts/t9wfhKJ7B38?feature=share)]
+
 Win Video:
 Lose Video:
 Full Game Play Video:
