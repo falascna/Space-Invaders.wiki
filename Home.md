@@ -49,13 +49,13 @@ This project implements a simplistic version of the classic Space Invaders game 
 <img width="590" height="388" alt="IMG_8401" src="https://github.com/user-attachments/assets/45af3828-adbf-41a2-a6a9-cd8776e11dec" />
 
 ## Videos
-This video features a brief clip of the typical gameplay that users can expect to see. The player moves back and forth, shooting bullets at the moving aliens while avoiding their bullets being shot back. [Shortened Game Play Video](https://youtube.com/shorts/t9wfhKJ7B38)
+* This video features a brief clip of the typical gameplay that users can expect to see. The player moves back and forth, shooting bullets at the moving aliens while avoiding their bullets being shot back. [Shortened Game Play Video](https://youtube.com/shorts/t9wfhKJ7B38)
 
-This video shows a short clip of what happens when the user wins. The player defeats all aliens, and the screen is cleared with just the word “WIN” present. [Win Scenario Video](https://youtube.com/shorts/eSO-fJbSpOI)
+* This video shows a short clip of what happens when the user wins. The player defeats all aliens, and the screen is cleared with just the word “WIN” present. [Win Scenario Video](https://youtube.com/shorts/eSO-fJbSpOI)
 
-This video shows a short clip of what happens when the user loses. The player is hit by one of the aliens’ bullets, and the screen is cleared with just the word “LOSE” present. [Lose Scenario Video](https://youtube.com/shorts/uLcwAIIROLc)
+* This video shows a short clip of what happens when the user loses. The player is hit by one of the aliens’ bullets, and the screen is cleared with just the word “LOSE” present. [Lose Scenario Video](https://youtube.com/shorts/uLcwAIIROLc)
 
-This video showcases the full gameplay that users can expect to see. The player moves, the player shoots, the aliens shoot, and the aliens move. Both the win and lose scenarios are displayed near the end of this clip. [Full Game Play Video](https://youtube.com/shorts/3RELXqaCf6M)
+* This video showcases the full gameplay that users can expect to see. The player moves, the player shoots, the aliens shoot, and the aliens move. Both the win and lose scenarios are displayed near the end of this clip. [Full Game Play Video](https://youtube.com/shorts/3RELXqaCf6M)
 
 # References
 1: All files were provided by Dr. Peter Jamieson in a zip file (VGA_ON_DE1_SOC_2024.zip) on Canvas to assist with the project. Any further references for these files can be accessed using his original files. The vga_driver_to_frame_buf.v file was the only one that was edited to make this project.
